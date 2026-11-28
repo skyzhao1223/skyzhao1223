@@ -86,6 +86,11 @@
       "en": "🎁 License-verified free assets for creators: {count} resources for music, SFX, footage, photos, fonts, icons, LUTs, mockups & 3D, each tagged with attribution and monetization rules. ([Browse →](https://skyzhao1223.github.io/free-for-creators/))",
       "zh": "🎁 许可透明的创作者免费素材清单:音乐、音效、视频素材、图片、字体、图标、LUT、样机与 3D 共 {count} 项,逐项标注署名与商用规则。([在线浏览 →](https://skyzhao1223.github.io/free-for-creators/))"
     },
+    "eye-challenge": {
+      "category": "resources",
+      "en": "找不同 (Spot the Difference) H5 game: one fully playable level, mobile-first, shipped to GitHub Pages. ([Play →](https://skyzhao1223.github.io/eye-challenge/))",
+      "zh": "找不同 H5 小游戏「眼力大挑战」:一关可完整玩通,移动端优先,已发布到 GitHub Pages。([在线玩 →](https://skyzhao1223.github.io/eye-challenge/))"
+    },
     "geo-contacts": {
       "category": "resources",
       "en": "Geographic contacts PWA with family tree and friend presence.",

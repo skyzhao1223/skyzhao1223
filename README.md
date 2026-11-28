@@ -4,7 +4,7 @@
 
 [![Blog](https://img.shields.io/badge/Blog-zhaosky.cn-2ea44f?style=flat-square)](https://zhaosky.cn)
 [![PyPI](https://img.shields.io/pypi/v/zspace-cli?style=flat-square&logo=pypi&logoColor=white&label=PyPI)](https://pypi.org/project/zspace-cli/)
-[![OSS](https://img.shields.io/badge/OSS-24%20merged%20PRs-2ea44f?style=flat-square)](https://github.com/skyzhao1223/open-source-contributions)
+[![OSS](https://img.shields.io/badge/OSS-27%20merged%20PRs-2ea44f?style=flat-square)](https://github.com/skyzhao1223/open-source-contributions)
 
 </div>
 
@@ -12,19 +12,23 @@ Building agent skills, MCP servers and CLI tools that make AI agents useful in r
 
 ## 🌍 Open-Source Contributions
 
-Merged work into repositories maintained by other teams — **24 PRs across 13 projects**, reviewed and merged by their maintainers.
+Merged work into repositories maintained by other teams — **27 PRs across 15 projects**, reviewed and merged by their maintainers.
 
 | Project | Contribution |
 |---|---|
-| **[openclaw/openclaw](https://github.com/openclaw/openclaw)** · 392k★ | 3 merged fixes — credential-staging cleanup that masked the real setup result ([#172379](https://github.com/openclaw/openclaw/pull/172379)), pointless same-model retries on Chinese quota exhaustion ([#172173](https://github.com/openclaw/openclaw/pull/172173)), malformed redaction entries breaking the log pipeline ([#173471](https://github.com/openclaw/openclaw/pull/173471)) |
-| **[anomalyco/opencode](https://github.com/anomalyco/opencode)** · 216k★ | Provider / PAT docs fixes and two dead links — [#42034](https://github.com/anomalyco/opencode/pull/42034) · [#42048](https://github.com/anomalyco/opencode/pull/42048) |
+| **[openclaw/openclaw](https://github.com/openclaw/openclaw)** · 395k★ | 4 merged fixes — credential-staging cleanup that masked the real setup result ([#172379](https://github.com/openclaw/openclaw/pull/172379)), pointless same-model retries on Chinese quota exhaustion ([#172173](https://github.com/openclaw/openclaw/pull/172173)), malformed redaction entries breaking the log pipeline ([#173471](https://github.com/openclaw/openclaw/pull/173471)), and Windows Gateways exiting under a proxy environment ([#176194](https://github.com/openclaw/openclaw/pull/176194)) |
+| **[anomalyco/opencode](https://github.com/anomalyco/opencode)** · 230k★ | Provider / PAT docs fixes and two dead links — [#42034](https://github.com/anomalyco/opencode/pull/42034) · [#42048](https://github.com/anomalyco/opencode/pull/42048) |
 | **[bradtraversy/design-resources-for-developers](https://github.com/bradtraversy/design-resources-for-developers)** · 67k★ | Listed [Free for Creators](https://github.com/skyzhao1223/free-for-creators) in the Others section — [#1801](https://github.com/bradtraversy/design-resources-for-developers/pull/1801) |
 | **[labring/FastGPT](https://github.com/labring/FastGPT)** · 30k★ | Root-caused "exported backup cannot be re-imported"; zh-CN typography pass — [#7590](https://github.com/labring/FastGPT/pull/7590) · [#7591](https://github.com/labring/FastGPT/pull/7591) |
 | **[esengine/DeepSeek-Reasonix](https://github.com/esengine/DeepSeek-Reasonix)** · 36k★ | Fixed a permanent session hang when an SSE client attaches after an approval is queued — [#7708](https://github.com/esengine/DeepSeek-Reasonix/pull/7708) |
-| **[Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft)** · 12k★ | Built its test & CI foundation from zero + `ClipCard` for real video footage — 6 merged PRs |
-| **[zhinianboke/xianyu-auto-reply](https://github.com/zhinianboke/xianyu-auto-reply)** · 7.7k★ | Shipped auto-messaging buyers after positive reviews (3 rating paths, dedup, idempotency) — [#332](https://github.com/zhinianboke/xianyu-auto-reply/pull/332) |
+| **[Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft)** · 23k★ | Built its test & CI foundation from zero + `ClipCard` for real video footage — 6 merged PRs |
+| **[zhinianboke/xianyu-auto-reply](https://github.com/zhinianboke/xianyu-auto-reply)** · 8.4k★ | Shipped auto-messaging buyers after positive reviews (3 rating paths, dedup, idempotency) — [#332](https://github.com/zhinianboke/xianyu-auto-reply/pull/332) |
+| **[mexiaosqwq/dsh-web-mobile](https://github.com/mexiaosqwq/dsh-web-mobile)** · 200★ | Batched DOM-observer callbacks and record-filtered menu scans so a 19.9k-event session stops janking on mobile — [#296](https://github.com/mexiaosqwq/dsh-web-mobile/pull/296) |
+| **[hqasmei/awesome-design-resources](https://github.com/hqasmei/awesome-design-resources)** · 81★ | Listed [Free for Creators](https://github.com/skyzhao1223/free-for-creators) in the design-resources list — [#44](https://github.com/hqasmei/awesome-design-resources/pull/44) |
 
-**[All 24 merged PRs →](https://github.com/skyzhao1223/open-source-contributions)**
+**[All 27 merged PRs →](https://github.com/skyzhao1223/open-source-contributions)**
+
+<sub>Two links above no longer resolve — `design-resources-for-developers` has pull requests disabled and `DeepSeek-Reasonix` is archived. The commits themselves remain in each repository.</sub>
 
 <!-- Hand-maintained. Keep this section above the PROJECTS markers: the weekly Action only rewrites between them. -->
 
@@ -46,7 +50,6 @@ Merged work into repositories maintained by other teams — **24 PRs across 13 p
 - **[ops-copilot](https://github.com/skyzhao1223/ops-copilot)** [![stars](https://img.shields.io/github/stars/skyzhao1223/ops-copilot?style=social)](https://github.com/skyzhao1223/ops-copilot/stargazers) — Self-hosted, self-healing ops. Alerts drive coding agents to fix their own bugs, gated by tests and human approval.
 - **[toposky](https://github.com/skyzhao1223/toposky)** [![stars](https://img.shields.io/github/stars/skyzhao1223/toposky?style=social)](https://github.com/skyzhao1223/toposky/stargazers) — System dependency graph with evidence and impact analysis
 - **[zspace-docs](https://github.com/skyzhao1223/zspace-docs)** [![stars](https://img.shields.io/github/stars/skyzhao1223/zspace-docs?style=social)](https://github.com/skyzhao1223/zspace-docs/stargazers) — zspace-cli 的文档站与落地页 —— 极空间 NAS 的命令行与 AI 接口
-- **[eye-challenge](https://github.com/skyzhao1223/eye-challenge)** [![stars](https://img.shields.io/github/stars/skyzhao1223/eye-challenge?style=social)](https://github.com/skyzhao1223/eye-challenge/stargazers) — —
 
 ## 🧩 DeepSeek Harness (DSH) Plugins
 
@@ -56,7 +59,8 @@ Merged work into repositories maintained by other teams — **24 PRs across 13 p
 
 ## 🎁 Resources & Apps
 
-- **[free-for-creators](https://github.com/skyzhao1223/free-for-creators)** [![stars](https://img.shields.io/github/stars/skyzhao1223/free-for-creators?style=social)](https://github.com/skyzhao1223/free-for-creators/stargazers) — 🎁 License-verified free assets for creators: 221 resources for music, SFX, footage, photos, fonts, icons, LUTs, mockups & 3D, each tagged with attribution and monetization rules. ([Browse →](https://skyzhao1223.github.io/free-for-creators/))
+- **[free-for-creators](https://github.com/skyzhao1223/free-for-creators)** [![stars](https://img.shields.io/github/stars/skyzhao1223/free-for-creators?style=social)](https://github.com/skyzhao1223/free-for-creators/stargazers) — 🎁 License-verified free assets for creators: 223 resources for music, SFX, footage, photos, fonts, icons, LUTs, mockups & 3D, each tagged with attribution and monetization rules. ([Browse →](https://skyzhao1223.github.io/free-for-creators/))
+- **[eye-challenge](https://github.com/skyzhao1223/eye-challenge)** [![stars](https://img.shields.io/github/stars/skyzhao1223/eye-challenge?style=social)](https://github.com/skyzhao1223/eye-challenge/stargazers) — 找不同 (Spot the Difference) H5 game: one fully playable level, mobile-first, shipped to GitHub Pages. ([Play →](https://skyzhao1223.github.io/eye-challenge/))
 <!-- PROJECTS:EN:END -->
 
 ## 🔗 Links

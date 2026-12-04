@@ -1,3 +1,1 @@
-<!-- PROJECTS:EN:START -->
 
-<!-- PROJECTS:EN:END -->
